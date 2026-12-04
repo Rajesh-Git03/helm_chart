@@ -1,0 +1,11 @@
+replicaCount: 1
+
+image:
+  repository: dummy-app
+  tag: v1
+  pullPolicy: Never
+
+service:
+  type: NodePort
+  port: 80
+  targetPort: 5000
